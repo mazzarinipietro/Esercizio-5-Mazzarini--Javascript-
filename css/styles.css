@@ -1,0 +1,63 @@
+.main {
+    margin-top: 2rem !important;
+    border: 2px solid rgb(230, 230, 37);
+}
+
+.main img {
+    width: 20rem;
+}
+
+.main div:nth-child(2) h2,
+.main div:nth-child(3) h2 {
+    margin-bottom: 2.5rem;
+}
+
+.main div:nth-child(1),
+.main div:nth-child(2):not(.main div:nth-child(2) div):not(.main div:nth-child(3) div) {
+    border-right: 2px solid yellow;
+}
+
+.main div:nth-child(2) button {
+    border-radius: 0.5rem;
+    border-color: rgb(74, 74, 204);
+    background-color: rgb(74, 74, 204);
+    color: white;
+    font-size: 1.2rem;
+    transition: all 0.3s;
+}
+
+.main div:nth-child(2) button:hover {
+    background-color: rgb(140, 54, 220);
+    border-color: rgb(140, 54, 220);
+    transform: rotate(67deg);
+}
+
+p {
+    margin: 0.3rem !important;
+}
+
+#innerMessage {
+    margin-top: 0.5rem;
+    opacity: 0;
+}
+
+.primaryNumber {
+    background-color: red;
+}
+
+.notTollerated {
+    background-color: cornflowerblue;
+}
+
+.noDividers {
+    background-color: orange;
+}
+
+.primaryNumber,
+.notTollerated,
+.noDividers,
+#innerMessage.textAppear {
+    color: white;
+    opacity: 1;
+    padding: 0.3rem;
+}

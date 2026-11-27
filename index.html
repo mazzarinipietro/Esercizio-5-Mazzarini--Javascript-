@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>esercizio 5 Mazzarini (Javascript)</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script defer src="js/main.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!--Hero Section-->
+    <section>
+        <div class="text-center bg-warning p-4">
+            <h1>SCRIPT JAVASCRIPT</h1>
+            <p>Una collezione di script javascript.</p>
+        </div>
+    </section>
+
+    <!--Main Section-->
+    <section>
+        <div class="main row text-center">
+            <div class="col-lg-4 col-sm-12">
+                <h2>COSA FA LO SCRIPT</h2>
+                <img src="images/javascript-logo-javascript-icon-transparent-free-png.webp" alt="Javascript logo">
+                <p class="bg-primary text-white">Inserisci un numero e lo script calcolerà i divisori</p>
+            </div>
+            <div class="col-lg-4 col-sm-6">
+                <h2>IL TUO INPUT</h2>
+                <div class="d-flex justify-content-around mb-2">
+                    <form>
+                        <input id="innerUserInput" placeholder="Inserisci un numero" type="number">
+                    </form>
+                    <button id="innerButton" onclick="findDividers()">Calcola</button>
+                </div>
+
+            </div>
+            <div class="col-lg-4 col-sm-6">
+                <h2>IL RISULTATO</h2>
+                <div id="resultsDiv">
+                    <p id="innerNumberOfDividers"></p>
+                    <p id="innerDividers"></p>
+                    <p id="innerMessage"></p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+</body>
+
+</html>
